@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Project Slider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <style>
+    body {
+      background: #f4f4f4; 
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; 
+    }
+
+   
+    .swiper {
+      width: 90%;
+      max-width: 1100px; 
+      height: 600px; 
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+    }
+
+  
+    .swiper-slide {
+      display: flex;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    
+    .slide-image-box {
+      width: 65%; 
+      height: 100%;
+    }
+
+    .slide-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+      display: block;
+    }
+
+   
+    .slide-content-box {
+      width: 35%; 
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center; 
+      position: relative;
+      text-align: left;
+    }
+
+ 
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 24px;
+      cursor: pointer;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .slide-content-box h2 {
+      font-size: 32px;
+      font-weight: normal;
+      color: #000;
+      margin-bottom: 20px;
+    }
+
+    .slide-content-box p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: #000 !important;
+      width: 40px;
+      height: 40px;
+    }
+    
+   
+    .swiper-button-next { right: 20px; }
+    .swiper-button-prev { left: auto; right: 70px; } 
+
+   
+    @media (max-width: 768px) {
+      .swiper { height: auto; margin: 20px; }
+      .swiper-slide { flex-direction: column; } 
+      .slide-image-box { width: 100%; height: 300px; }
+      .slide-content-box { width: 100%; padding: 30px; box-sizing: border-box; }
+      .swiper-button-prev { left: 10px; right: auto; } 
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m1.avif" alt="Angela Residence">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Angela Residence</h2>
+          <p>Describe your image here. Use catchy text to tell people the story behind the photo. Go to "Manage Media" to add your content.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m2.avif" alt="Sam Valley Highway">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Sam Valley Highway</h2>
+          <p>This highway project connects the major industrial zones with the residential areas, reducing traffic by 40%.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m3.avif" alt="Irving Industrial Region">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Irving Industrial Region</h2>
+          <p>A massive complex built for heavy industry, featuring state-of-the-art sustainable energy systems.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m4.avif" alt="Mission Lake Bridge">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Mission Lake Bridge</h2>
+          <p>Spanning over 2km across Mission Lake, this bridge is an engineering marvel completed in 2021.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m5.avif" alt="Halston Parkway">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Halston Parkway</h2>
+          <p>Residential development surrounded by green parks and modern infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m6.avif" alt="Sunnydale Apartment Complex">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Sunnydale Apartments</h2>
+          <p>Luxury apartments with a focus on community living and open spaces.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m7.avif" alt="North Campus HQ">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>North Campus HQ</h2>
+          <p>The new headquarters for TechGlobal, featuring glass facades and solar roofing.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m8.avif" alt="West Ridge Hill Interchange">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>West Ridge Interchange</h2>
+          <p>A complex interchange design that solved the city's biggest bottleneck.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m9.avif" alt="Windsor Creek Neighbourhood">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Windsor Creek</h2>
+          <p>A quiet, suburban neighborhood designed for families.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m10.avif" alt="Great Hill New Campus">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Great Hill New Campus</h2>
+          <p>Educational facility expansion including labs and a new library.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m11.avif" alt="Oceanside Railway Station">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Oceanside Station</h2>
+          <p>Modernizing public transport with this new high-speed rail station.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m12.avif" alt="System Inc. HQ">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>System Inc. HQ</h2>
+          <p>Corporate office building with a unique curved architectural design.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m13.avif" alt="Old Ferry Terminal">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Old Ferry Terminal</h2>
+          <p>Restoration of the historic terminal, blending old charm with new utility.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m14.avif" alt="Highland West Parkway">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Highland West Parkway</h2>
+          <p>Developing new roads to support the expanding western district.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="slide-image-box">
+          <img src="../projeqt sur/m15.avif" alt="Mills Way Interchange">
+        </div>
+        <div class="slide-content-box">
+          <a href="#" class="close-btn">✕</a>
+          <h2>Mills Way Interchange</h2>
+          <p>Connecting the north and south sectors with seamless highway access.</p>
+        </div>
+      </div>
+
+    </div>
+    
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true, 
+      keyboard: {
+        enabled: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+</body>
+
+</html>
